@@ -1,0 +1,6 @@
+{
+  "name": "Crypto Airdrop Pricing Calculator",
+  "description": "A professional-grade calculator for pricing crypto airdrops using jump-diffusion models and Monte Carlo simulations, based on the 'Crypto Airdrop Pricing' research paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
